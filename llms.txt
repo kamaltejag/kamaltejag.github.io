@@ -27,10 +27,9 @@ Java, Spring Boot, Vert.x, NATS, Kafka, Redis, PostgreSQL, MongoDB, AWS, Docker,
 - [Plamaco](https://plamaco.com/): an app that keeps track of what's in your kitchen and suggests recipes from it, built end to end with AI coding tools. Live on the App Store.
 - [Brevify](https://github.com/kamaltejag/brevify): a URL shortener in Spring Boot, with Redis keeping redirects fast and Kafka handling click tracking.
 - [Disappr](https://github.com/kamaltejag/disappr) (2018): anonymous messages that delete themselves after a set time.
-- [COVID-19 tracker](https://github.com/kamaltejag/corona-tracker) (2020): Johns Hopkins data in PHP, made for a Packetcode video.
-- [Face mask detection](https://github.com/kamaltejag/face_mask_detection) (2020): OpenCV + Tkinter desktop app that flags faces without a mask.
 - [Face Aided Attendance Management System](https://github.com/kamaltejag/faams) (2021): face-recognition attendance system on a Raspberry Pi; minor project for my degree.
 - [Pneumonia detection using CNN](https://github.com/kamaltejag/cnn-for-pneumonia-detection) (2021): a CNN that detects pneumonia in lung images; major project for my degree.
+- [COVID-19 tracker](https://github.com/kamaltejag/corona-tracker) (2020): Johns Hopkins data in PHP, made for a Packetcode video.
 
 ## Packetcode videos
 
